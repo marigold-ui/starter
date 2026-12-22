@@ -12,7 +12,7 @@
   "homepage": "https://github.com/marigold-ui/starter#readme",
   "packageManager": "pnpm@12.23.0",
   "devDependencies": {
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "6.3.0",
     "autoprefixer": "10.7.0",
