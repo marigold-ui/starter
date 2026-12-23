@@ -21,10 +21,10 @@
     "vite": "8.4.4"
   },
   "dependencies": {
-    "@marigold/components": "18.4.0",
-    "@marigold/icons": "2.0.5",
-    "@marigold/system": "18.4.0",
-    "@marigold/theme-rui": "6.3.0",
+    "@marigold/components": "18.7.0",
+    "@marigold/icons": "2.0.8",
+    "@marigold/system": "18.7.0",
+    "@marigold/theme-rui": "6.4.2",
     "@tailwindcss/vite": "4.3.5",
     "react": "19.3.1",
     "react-dom": "19.3.1"
